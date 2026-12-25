@@ -9,7 +9,7 @@ My submission for the Altair recruitment task: a logic problem in C++ plus writt
 | `220041137_Sheikh_Mosheul_Akbar_LogicalTask2.cpp` | Logical task 2: builds a directed graph of letters from word pairs, then runs a depth-first search from each letter to find the largest set reachable from one start and check whether it covers `n` nodes. |
 | `LogicalTask2partB_220041137.pdf` | Write-up for part B of the logical task. |
 | `Theoretical Section Task 1.pdf` | Answers to the theory section. |
-| `Miscalllenous.docx` | Supporting notes. |
+| `Miscellaneous.docx` | Supporting notes. |
 
 ## Running the solution
 
